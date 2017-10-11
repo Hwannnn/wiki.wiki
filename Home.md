@@ -36,7 +36,7 @@
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EC%A0%95%EC%A0%81.PNG?raw=true)
 
-* <정적 include 부모의 변환된 서블릿 코드>
+* <정적 include 부모의 변환된 서블릿 코드> : 자식의 jsp 내용이 모두 포함되어 서블릿 코드로 변환된 것을 볼 수 있다.
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EC%A0%95%EC%A0%81.PNG?raw=true)
 
@@ -44,7 +44,7 @@
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EB%8F%99%EC%A0%81.PNG?raw=true)
 
-* <동적 include 부모의 변환된 서블릿 코드>
+* <동적 include 부모의 변환된 서블릿 코드> : 자식의 jsp 내용이 포함되는 것이 아니라 런타임시 RequestDispatcher.include()를 수행하는 코드가 들어가 있는 것을 볼 수 있다.
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EB%8F%99%EC%A0%81.PNG?raw=true)
 
@@ -52,7 +52,7 @@
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%A0%95%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
 
-* <동적 include 부모 jsp 결과 화면> : 자식 jsp와 변수가 공유되지 않으므로 에러 발생.
+* <동적 include 부모 jsp 결과 화면> : 자식 jsp와 변수가 공유되지 않으므로 에러 발생한다.
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%8F%99%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
 
