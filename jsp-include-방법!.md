@@ -1,5 +1,3 @@
-# jsp include 방법!
-
 ## <%@ include file="URL" %>
 * jsp 전용태그 지시자로써, 정적 include라고 부른다.
 * 부모 jsp 파일이 서블릿 자바 파일로 변환 되기 전에 자식 jsp 파일의 모든 내용이 부모 jsp 파일에 include 한다.
