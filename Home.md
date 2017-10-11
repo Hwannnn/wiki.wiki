@@ -54,7 +54,8 @@
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%A0%95%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
 
-### <동적 include 부모 jsp 결과 화면> : 자식 jsp와 변수가 공유되지 않으므로 에러 발생한다.
+### <동적 include 부모 jsp 결과 화면>
+### 자식 jsp와 변수가 공유되지 않으므로 에러 발생한다.
 
 ![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%8F%99%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
 
