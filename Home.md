@@ -13,26 +13,6 @@
 * 정적 include 와 달리, 하나의 서블릿 자바 파일에 모든 내용이 포함되어 컴파일 되는 것이 아니라서 변수들이 공유 되지 않는다.
 * 단, 부모 jsp 파일에서 선언한 변수를 <jsp:param name="" value="" /> 를 통해 자식 jsp 파일에서 request.getParameter로 꺼내 사용할 수 있다.
 
-<정적 include 부모의 jsp 코드>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EC%A0%95%EC%A0%81.PNG?raw=true)
-
-<정적 include 부모의 변환된 서블릿 코드>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EC%A0%95%EC%A0%81.PNG?raw=true)
-
-<동적 include 부모의 jsp 코드>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EB%8F%99%EC%A0%81.PNG?raw=true)
-
-<동적 include 부모의 변환된 서블릿 코드>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EB%8F%99%EC%A0%81.PNG?raw=true)
-
-<자식의 jsp 코드>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%9E%90%EC%8B%9Djsp.PNG?raw=true)
-
-<정적 include 부모 jsp 결과 화면>
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%A0%95%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
-
-<동적 include 부모 jsp 결과 화면> : 자식 jsp와 변수가 공유되지 않으므로 에러 발생.
-![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%8F%99%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
 
 ### 하나의 파일에 모두 포함 시켜 컴파일되어 웹 브라우저로 보여지는 부분을 정적이라 표현하고.
 ### 각각이 컴파일 되어진 것들을 웹 브라우저로 보여질때 include되는 부분을 보고 동적이라고 하는것 같다.
@@ -43,3 +23,34 @@
 * 위에서 언급한 두 가지 방법으로는 할 수 없는 원격지의 jsp 파일을 include 할 수 있다.
 * 사실 동적 include 방법을 조금 더 강력하게 만든 방법이라고 한다. 그 중 가장 큰 특징이 원격지 파일 include.
 * 변수를 넘겨 주는 방법 또한 <c:param name="" value=""></c:param> 으로 비슷하다.
+
+***
+
+* <정적 include 부모의 jsp 코드>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EC%A0%95%EC%A0%81.PNG?raw=true)
+
+* <정적 include 부모의 변환된 서블릿 코드>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EC%A0%95%EC%A0%81.PNG?raw=true)
+
+* <동적 include 부모의 jsp 코드>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8jsp_%EB%8F%99%EC%A0%81.PNG?raw=true)
+
+* <동적 include 부모의 변환된 서블릿 코드>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%B6%80%EB%AA%A8%EC%84%9C%EB%B8%94%EB%A6%BF%EC%BD%94%EB%93%9C_%EB%8F%99%EC%A0%81.PNG?raw=true)
+
+* <자식의 jsp 코드>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%9E%90%EC%8B%9Djsp.PNG?raw=true)
+
+* <정적 include 부모 jsp 결과 화면>
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EC%A0%95%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
+
+* <동적 include 부모 jsp 결과 화면> : 자식 jsp와 변수가 공유되지 않으므로 에러 발생.
+
+![](https://github.com/Hwannnn/wiki/blob/master/jsp_include/%EB%8F%99%EC%A0%81include%EA%B2%B0%EA%B3%BC.PNG?raw=true)
+
