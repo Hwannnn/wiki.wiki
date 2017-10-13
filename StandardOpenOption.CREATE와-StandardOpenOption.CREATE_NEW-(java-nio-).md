@@ -6,7 +6,6 @@
 ## StandardOpenOption.CREATE_NEW
 * File.write(path, byte, StandardOpenOption.CREATE_NEW)
 * 파일이 존재하지 않으면 새로 쓰고, 존재하면 IOException 상속받는 java.nio.file.FileAlreadyExistsException이 발생 한다.
-* 
 
 
 ## 파일이 없으면 쓰고, 존재해도 덮어써버리려면?
