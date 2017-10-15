@@ -92,7 +92,7 @@
 * 이 속성에 의해 운영체제의 OS 타입이나 컴파일 된 모듈들의 정보들이 노출 될 수 있기에 최소한의 정보만을 제공하도록 prod로 설정하는 것이 좋다.
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/%EC%95%84%ED%8C%8C%EC%B9%98ServerTokens%EC%86%8D%EC%84%B1.PNG?raw=true)
 
-### \<Directory />...</Directory>
+### \<Directory />...\</Directory>
 *  지정한 디렉토리 이하의 모든 웹문서들에 대해, 어떤 서비스와 기능을 허용하고 거부할 것인지 설정하는 속성이다.
 <br/>
 
