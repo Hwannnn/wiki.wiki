@@ -5,9 +5,7 @@
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/%EC%95%84%ED%8C%8C%EC%B9%98ServerTokens%EC%86%8D%EC%84%B1.PNG?raw=true)
 
 ### ServerRoot
-* 아파치의 홈 디렉토리를 지정하는 속성이며 절대경로로 지정한다.
-
-<br>
+* 아파치의 홈 디렉토리를 지정하는 속성이며 절대경로로 지정한다.<br>
 
 * 이후에 나오는 대부분의 경로들은 이 경로를 상대경로로 지정된다.
 
