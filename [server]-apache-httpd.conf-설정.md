@@ -60,34 +60,6 @@
 * 서버의 웹 문서가 있는 경로를 지정하는 속성이다.
 * 경로 끝에 /를 추가해서는 안된다.
 
-### <Directory />...</Directory>
-*  지정한 디렉토리 이하의 모든 웹문서들에 대해, 어떤 서비스와 기능을 허용하고 거부할 것인지 설정하는 속성이다.
-<br/>
-
-* Option는 지정한 루트(여기선 /)에 모든 파일들에 적용할 접근제어를 설정한다.
-* 가상호스트를 사용하는 경우나 하위 디렉토리에서 위와 같은(/) 상위 디렉토리에 대한 설정이 있어도 다시 설정할 수 있다.
-* 예를들어 가상호스트에서 다시 Options를 설정하는데 상위 디렉토리의 설정값을 제거하기 위해 -를 붙여서 Options -FollowSymLinks 처럼 쓸 수 있다.
-* 또한, 추가하기 위해서는 +를 통해 상위 디렉토리에 없는 설정을 추가할 수도 있다.
-![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Options%EC%84%A4%EC%A0%95.PNG?raw=true)
-<br/>
-
-* AllowOverride 어떻게 접근을 허락할 것인가에 대해 설정한다.
-* 중복 설정이 가능하고, 그런 경우 가장 최근에 설정된 값이 항상 우선 적용된다.
-![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/AllowOverride%EC%84%A4%EC%A0%95.PNG?raw=true)
-<br/>
-
-* Order 접근을 통제하는 순서에 대해 설정한다.
-* Allow from, Deny from
-
-### AccessFileName
-* 접근데어 정보 내용을 담고 있는 파일을 지정하는 속성이다.
-* 통상적으로 .htaccess 라는 이름을 사용한다.
-
-### DirectoryIndex {index.jsp, index.html ...}
-* 웹 사이트의 포기 페이지 파일을 지정하는 속성이다.
-* 여러 개를 입력할 수도 있고 순서대로 읽는다.
-* 파일이 없는 경우에는 Options 설정이 Indexes/All이 지정된 경우 디렉토리 내의 파일 리스트를 보여주지만, 그렇지 않은 경우 Not Found 에러 페이지를 보여준다.
-
 ### HostnameLookups {On, Off}
 * 클라이언트의 웹 문서 접근기록을 남길 때 클라이언트의 IP에 대한 DNS가 있는 경우 DNS를 찾아 기록하기 위해 지정하는 속성이다.
 * 이때, DNS를 찾는데 트래픽이 생기므로 보통 Off로 설정하여 IP 주소만 남긴다.
@@ -119,3 +91,32 @@
 ### AddDefaultCharset
 * 아파치 서버에서 외부로 나가는 모든 웹 문서들에 대해 기본 charset을 지정한 것이다.
 * 최근 대부분은 UTF-8을 사용한다.
+
+### <Directory />...</Directory>
+*  지정한 디렉토리 이하의 모든 웹문서들에 대해, 어떤 서비스와 기능을 허용하고 거부할 것인지 설정하는 속성이다.
+<br/>
+
+* Option는 지정한 루트(여기선 /)에 모든 파일들에 적용할 접근제어를 설정한다.
+* 가상호스트를 사용하는 경우나 하위 디렉토리에서 위와 같은(/) 상위 디렉토리에 대한 설정이 있어도 다시 설정할 수 있다.
+* 예를들어 가상호스트에서 다시 Options를 설정하는데 상위 디렉토리의 설정값을 제거하기 위해 -를 붙여서 Options -FollowSymLinks 처럼 쓸 수 있다.
+* 또한, 추가하기 위해서는 +를 통해 상위 디렉토리에 없는 설정을 추가할 수도 있다.
+![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Options%EC%84%A4%EC%A0%95.PNG?raw=true)
+<br/>
+
+* AllowOverride 어떻게 접근을 허락할 것인가에 대해 설정한다.
+* 중복 설정이 가능하고, 그런 경우 가장 최근에 설정된 값이 항상 우선 적용된다.
+![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/AllowOverride%EC%84%A4%EC%A0%95.PNG?raw=true)
+<br/>
+
+* Order 접근을 통제하는 순서에 대해 설정한다.
+* Allow from, Deny from
+
+### AccessFileName
+* 접근데어 정보 내용을 담고 있는 파일을 지정하는 속성이다.
+* 통상적으로 .htaccess 라는 이름을 사용한다.
+
+### DirectoryIndex {index.jsp, index.html ...}
+* 웹 사이트의 포기 페이지 파일을 지정하는 속성이다.
+* 여러 개를 입력할 수도 있고 순서대로 읽는다.
+* 파일이 없는 경우에는 Options 설정이 Indexes/All이 지정된 경우 디렉토리 내의 파일 리스트를 보여주지만, 그렇지 않은 경우 Not Found 에러 페이지를 보여준다.
+
