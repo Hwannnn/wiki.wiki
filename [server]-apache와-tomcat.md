@@ -31,7 +31,6 @@
 ### 아파치의 정적인 데이터 처리가 톰캣보다 성능면에서 좋다.
 * 아파치-톰캣 연동에 대해 구글링을 해보면 위의 내용을 몇몇의 블로그 글을 볼 수 있었다.
 * 그런데, 톰캣 5.5 이상부터는 아파치와 같은 httpd native 모듈을 이용해 정적인 데이터를 처리하기 때문에 성능상에 차이가 없다고 한다.
-* 연동하는 이유에 대해 위에서 언급한 많은 타당한 이유들이 있지만, 정적인 데이터 처리가 빠르다는 이유는 적절하지 않다.
 * 더 상세한 내용들은 아래에..
 * http://toby.epril.com/?p=1125
 * http://www.tomcatexpert.com/blog/2010/03/24/myth-or-truth-one-should-always-use-apache-httpd-front-apache-tomcat-improve-perform
