@@ -8,15 +8,28 @@
 <br/>
 
 1. 특정한 단어 고르기.
-* 무의미한 단어를 피하고, 매우 구체적인 단어를 선택하기  
+* 무의미한 단어보다는 **매우 구체적이고 화려한 단어**를 선택하기  
+* 하지만, 구체적이고 화려한 단어가 꼭 좋은 것은 아니다.
+* 같은 의미로 더 일반적인 단어가 보기 좋을 수도 있다!. (explode -> split)
 `send` -> `deliver, dispatch, announce, distribute, route`  
 `find` -> `search, extract, locate, recover`  
 `start` -> `launch, create, begin, open`  
 `make` -> `create, setup, build, generate, compose, add, new`
 <br/>
 
-
 2. 보편적인 이름 피하기.(혹은 언제 그런 이름을 사용해야하는지 깨닫기)
+* tmp, retval, foo 와 같은 이름은 변수를 표현하는데 책임을 회피하는 것과 같다.
+* 이런 책임없는 이름보다는 **개체의 값이나 목적을 정확하게 설명하는 이름**을 선택해야 한다.
+* 즉, 더 좋은 이름은 변수의 목적이나 담고 있는 값을 설명해주어야 한다.
+<br/>
+
+* 하지만! 오히려 보편적인 이름이 필요한 의미를 전달해주는 경우도 있다.
+`if (right < left) {  
+tmp = right;  
+right = left  
+left = tmp;  
+}`
+
 
 3. 추상적인 이름 대신 구체적인 이름 사용하기.
 
