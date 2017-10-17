@@ -11,10 +11,10 @@
 * 무의미한 단어보다는 **매우 구체적이고 화려한 단어**를 선택하기  
 * 하지만, 구체적이고 화려한 단어가 꼭 좋은 것은 아니다.
 * 같은 의미로 더 일반적인 단어가 보기 좋을 수도 있다!. (explode -> split)  
-'send'  | deliver, dispatch, announce, distribute, route  
-'find' | search, extract, locate, recover  
-'start' | launch, create, begin, open  
-'make'  | create, setup, build, generate, compose, add, new  
+`send` -> `deliver, dispatch, announce, distribute, route`  
+`find` -> `search, extract, locate, recover`  
+`start` -> `launch, create, begin, open`  
+`make` -> `create, setup, build, generate, compose, add, new`  
 <br/>
 
 2. 보편적인 이름 피하기.(혹은 언제 그런 이름을 사용해야하는지 깨닫기)
@@ -25,10 +25,10 @@
 
 * 하지만! 오히려 보편적인 이름이 필요한 의미를 전달해주는 경우도 있다.
 `if (right < left) {
-    tmp = right;  
-    right = left
-    left = tmp;
-    }`
+>tmp = right;  
+right = left;  
+left = tmp;  
+}`
 
 
 3. 추상적인 이름 대신 구체적인 이름 사용하기.
