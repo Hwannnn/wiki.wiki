@@ -24,7 +24,7 @@
 <br/>
 
 * 하지만! 오히려 보편적인 이름이 필요한 의미를 전달해주는 경우도 있다.  
-`if (right < left) {  
+>`if (right < left) {  
 tmp = right;  
 right = left;  
 left = tmp;  
