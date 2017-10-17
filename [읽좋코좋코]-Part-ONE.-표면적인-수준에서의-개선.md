@@ -24,11 +24,11 @@
 <br/>
 
 * 하지만! 오히려 보편적인 이름이 필요한 의미를 전달해주는 경우도 있다.  
->if (right < left) {  
->    tmp = right;  
->    right = left;  
->    left = tmp;  
->}
+`if (right < left) {  
+nbsp;nbsp;nbsp;nbsp;tmp = right;  
+nbsp;nbsp;nbsp;nbsp;right = left;  
+nbsp;nbsp;nbsp;nbsp;left = tmp;  
+}`
 
 
 3. 추상적인 이름 대신 구체적인 이름 사용하기.
