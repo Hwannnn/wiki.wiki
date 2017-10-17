@@ -1,4 +1,4 @@
-# 읽기 좋은 코드가 좋은 코드다 _ 한빛미디어
+> # 읽기 좋은 코드가 좋은 코드다 _ 한빛미디어
 <br/>
 
 ## Part ONE. 표면적인 수준에서의 개선
@@ -24,11 +24,11 @@
 <br/>
 
 * 하지만! 오히려 보편적인 이름이 필요한 의미를 전달해주는 경우도 있다.  
-if (right < left) {  
-nbsp;nbsp;nbsp;nbsp;tmp = right;  
-nbsp;nbsp;nbsp;nbsp;right = left;  
-nbsp;nbsp;nbsp;nbsp;left = tmp;  
-}
+	if (right < left) {  
+	tmp = right;  
+	right = left;  
+	left = tmp;  
+	}
 
 
 3. 추상적인 이름 대신 구체적인 이름 사용하기.
