@@ -8,7 +8,7 @@
 <br/>
 
 1. 특정한 단어 고르기.
-* 무의미한 단어를 피하고, 매우 구체적인 단어를 선택하기
+* 무의미한 단어를 피하고, 매우 구체적인 단어를 선택하기  
 `send` -> `deliver, dispatch, announce, distribute, route`  
 `find` -> `search, extract, locate, recover`  
 `start` -> `launch, create, begin, open`  
