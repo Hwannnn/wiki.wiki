@@ -34,4 +34,4 @@
 
 * 아래 사진을 보면 @ModelAttribute("department") 메소드를 선언하여 어떤 부서정보를 가져온 Department를 셋팅해놓고
 * @ModelAttribute("department") 파라미터를 사용하면 커스텀으로 지정한 Department를 가져올 수 있다.
-![](https://github.com/Hwannnn/wiki/blob/master/modelAttribute/modelattribute%EB%A9%94%EC%86%8C%EB%93%9C.PNG?raw=true)
+![](https://github.com/Hwannnn/wiki/blob/master/modelAttribute/modelAttribute%EB%A9%94%EC%86%8C%EB%93%9C.PNG?raw=true)
