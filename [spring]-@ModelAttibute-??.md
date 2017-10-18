@@ -32,6 +32,6 @@
 * 공통적으로 추가되는 모델 파라미터를 따로 정의해놓고 자동으로 추가시키는 것 같다.
 <br/>
 
-* 아래 사진을 보면 @ModelAttribute("department") 메소드를 선언하여 어떤 부서정보를 가져온 Department를 셋팅해놓고
-* @ModelAttribute("department") 파라미터를 사용하면 커스텀으로 지정한 Department를 가져올 수 있다.
+* 아래 사진을 보면 @ModelAttribute("article") 메소드를 선언하여 no 정보를 통해 게시글 정보를 가져와서 article 객체을 반환하도록 셋팅해놓고,
+* 다른 메소드에서 커스텀 해놓은 ModelAttribute("article") Article article 객체를 사용할 수 있다.
 ![](https://github.com/Hwannnn/wiki/blob/master/modelAttribute/modelAttribute%EB%A9%94%EC%86%8C%EB%93%9C.PNG?raw=true)
