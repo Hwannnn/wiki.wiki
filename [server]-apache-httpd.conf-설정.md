@@ -58,6 +58,11 @@
 * 클라이언트의 웹 문서 접근기록을 남길 때 클라이언트의 IP에 대한 DNS가 있는 경우 DNS를 찾아 기록하기 위해 지정하는 속성이다.
 * 이때, DNS를 찾는데 트래픽이 생기므로 보통 Off로 설정하여 IP 주소만 남긴다.
 
+### ServerTokens {Prod, Major, Minor, Min, OS, Full}
+* 아파치의 HTTP로서 응답할 헤드를 설정하는 속성이다.
+* 이 속성에 의해 운영체제의 OS 타입이나 컴파일 된 모듈들의 정보들이 노출 될 수 있기에 최소한의 정보만을 제공하도록 prod로 설정하는 것이 좋다.
+![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/%EC%95%84%ED%8C%8C%EC%B9%98ServerTokens%EC%86%8D%EC%84%B1.PNG?raw=true)
+
 ### ExtendedStatus {On, Off}
 * 아파치의 상태를 모니터링 할 때, 자세한 상태정보기능을 제공할지를 지정하는 속성이다.
 
@@ -86,11 +91,6 @@
 
 ### LogFormat
 * 로그를 어떤 포맷으로 기록할 지 지정하는 속성이다.
-
-### ServerTokens {Prod, Major, Minor, Min, OS, Full}
-* 아파치의 HTTP로서 응답할 헤드를 설정하는 속성이다.
-* 이 속성에 의해 운영체제의 OS 타입이나 컴파일 된 모듈들의 정보들이 노출 될 수 있기에 최소한의 정보만을 제공하도록 prod로 설정하는 것이 좋다.
-![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/%EC%95%84%ED%8C%8C%EC%B9%98ServerTokens%EC%86%8D%EC%84%B1.PNG?raw=true)
 
 ### \<Directory />...\</Directory>
 *  지정한 디렉토리 이하의 모든 웹문서들에 대해, 어떤 서비스와 기능을 허용하고 거부할 것인지 설정하는 속성이다.
