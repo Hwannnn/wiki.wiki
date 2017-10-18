@@ -12,7 +12,6 @@
 <br/>
 
 * @ModelAttribute를 생략해도 위의 규칙을 지키면 자바 빈의 프로퍼티에 바인딩된다.
-* 즉, 생략가능하다.
 
 ### model.addAttribute 와 같은 동작!?
 * model.addAttribute()와 같이 자동으로 뷰에 리턴하는 모델 파라미터로 추가된다.
