@@ -18,6 +18,7 @@
 * 기본적으로 자바 빈 클래스의 이름을 키로 모델이 등록되지만, @ModelAttribute("article") 과 같이 다른 이름을 지정할 수 도 있다.
 * 또한, 지정하지 않았을 경우에 param.을 통해서도 접근 가능하다!
 * 어떤 리스트 검색 조회시, 검색 정보들을 그대로 다시 뷰로 반환할 때 사용하면 유용하다.
+<br/>
 
 ### @RequestParam과 차이점
 * 클라이언트의 요청 파라미터를 메소드 파라미터와 1:1로 바인딩 받는 것은 RequestParam이고 자바 빈 오브젝트의 프로퍼티에 바인딩받는 것은 ModelAttribute이다.
@@ -27,6 +28,7 @@
 * requestMapping이 일어나기 전에 실행되며, 커스텀으로 셋팅된 모델을 가져올 수 있다.
 * 클래스 내의 다른 컨트롤러 메소드의 모델 파라미터에 자동으로 추가된다.
 * 공통적으로 추가되는 모델 파라미터를 따로 정의해놓고 자동으로 추가시키는 것 같다.
+* requestMapping된 메소드가 호출되면, 그전에 DefaultAnnotationHandlerMapping이 HandlerMethodInvoker을 이용해 @ModelAttribute가 선언된 메소드를 먼저 실행하여 model 객체에 addAttribute한다.
 <br/>
 
 * 아래 사진을 보면 @ModelAttribute("article") 메소드를 선언하여 no 정보를 통해 게시글 정보를 가져와서 article 객체을 반환하도록 셋팅해놓고,
