@@ -26,7 +26,12 @@
 * 클라이언트의 요청 파라미터를 메소드 파라미터와 1:1로 바인딩 받는 것은 RequestParam이고 자바 빈 오브젝트의 프로퍼티에 바인딩받는 것은 ModelAttribute이다.
 
 
-## 메소드 @ModelAttribute public Article test() {...}
-* 뷰에 리턴하는 모델 파라미터를 생성하는 메소드로 지정하기 위해 사용한다.
+## 메소드 @ModelAttribute("article") public Article setArticle() {...}
+* requestMapping이 일어나기 전에 실행되며, 같은 @ModelAttribute를 파라미터로 쓸 때 커스텀으로 셋팅된 모델을 가져올 수 있다.
 * 클래스 내의 다른 컨트롤러 메소드의 모델 파라미터에 자동으로 추가된다.
 * 공통적으로 추가되는 모델 파라미터를 따로 정의해놓고 자동으로 추가시키는 것 같다.
+<br/>
+
+* 아래 사진을 보면 @ModelAttribute("department") 메소드를 선언하여 어떤 부서정보를 가져온 Department를 셋팅해놓고
+* @ModelAttribute("department") 파라미터를 사용하면 커스텀으로 지정한 Department를 가져올 수 있다.
+![](https://github.com/Hwannnn/wiki/blob/master/modelAttribute/modelattribute%EB%A9%94%EC%86%8C%EB%93%9C.PNG?raw=true)
