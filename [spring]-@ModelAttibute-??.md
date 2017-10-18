@@ -27,7 +27,7 @@
 
 
 ## 메소드 @ModelAttribute("article") public Article setArticle() {...}
-* requestMapping이 일어나기 전에 실행되며, 같은 @ModelAttribute를 파라미터로 쓸 때 커스텀으로 셋팅된 모델을 가져올 수 있다.
+* requestMapping이 일어나기 전에 실행되며, 커스텀으로 셋팅된 모델을 가져올 수 있다.
 * 클래스 내의 다른 컨트롤러 메소드의 모델 파라미터에 자동으로 추가된다.
 * 공통적으로 추가되는 모델 파라미터를 따로 정의해놓고 자동으로 추가시키는 것 같다.
 <br/>
