@@ -1,7 +1,7 @@
-## @ModelAttribute 란...
+# @ModelAttribute 란...
 * 이 어노테이션은 메소드에도 쓸 수 있고 메소드의 파라미터에도 쓸 수 있는데,
 * 어디서 쓰이냐에 따라 다른 의미로 동작한다.
-
+<br/>
 
 ## 파라미터 @ModelAttribute String article
 * 객체변환의 기술 중 하나로써, 클라이언트가 전송하는 정보와 자바 빈의 프로퍼티가 1:1로 바인딩 된다.
@@ -24,7 +24,7 @@
 
 ### @RequestParam과 차이점
 * 클라이언트의 요청 파라미터를 메소드 파라미터와 1:1로 바인딩 받는 것은 RequestParam이고 자바 빈 오브젝트의 프로퍼티에 바인딩받는 것은 ModelAttribute이다.
-
+<br/>
 
 ## 메소드 @ModelAttribute("article") public Article setArticle() {...}
 * requestMapping이 일어나기 전에 실행되며, 커스텀으로 셋팅된 모델을 가져올 수 있다.
