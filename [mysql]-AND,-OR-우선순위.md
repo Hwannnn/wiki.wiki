@@ -10,7 +10,7 @@
 <br/>
 
 ### 실제 결과
-![](https://github.com/Hwannnn/wiki/blob/master/sql_and_or/sqlEX3.PNG?raw=true)
+![](https://github.com/Hwannnn/wiki/blob/master/sql_and_or/sqlEx3.PNG?raw=true)
 <br/>
 
 ### AND가 OR보다 우선순위가 높으므로 나타난 결과
