@@ -14,7 +14,7 @@
 <br/>
 
 ### AND가 OR보다 우선순위가 높으므로 나타난 결과
-### 실제로는 `SELECT * FROM ex WHERE a=1 OR (a=2 AND b=1) OR b=2`과 같이 실행된 것.
+### 실제로는 `SELECT * FROM ex WHERE a=1 OR (a=2 AND b=1) OR b=2`이 실행된 것.
 <br/>
 
 ### 그러니 `SELECT * FROM ex WHERE (a=1 OR a=2) AND (b=1 OR b=2)`처럼 문제의 목적?에 맞게 괄호를 잘 적으면 기대했던 결과를 조회할 수 있다. 
