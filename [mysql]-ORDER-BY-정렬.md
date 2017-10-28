@@ -1,9 +1,9 @@
 ### ORDER BY를 할 때, 같은 값에 대한 행의 순서는 일정하지 않다.
-* 다음과 같은 테이블이 있다고 하자.
+* 다음과 같은 테이블이 있다고 하자.  
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/%EC%9B%90%EB%B3%B8.PNG?raw=true)
 <br/>
 
-* `select * from category order by main_no ASC` 쿼리를 실행해보자.
+* `select * from category order by main_no ASC` 쿼리를 실행해보자.  
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/%EC%A0%95%EB%A0%AC%ED%9B%84.PNG?raw=true)
 <br/>
 
