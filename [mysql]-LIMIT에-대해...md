@@ -12,6 +12,12 @@
 ### LIMIT -> WHERE
 * LIMIT을 WHERE을 이용해서도 동일한 결과를 보일 수 있지만, 내부적인 처리는 전혀 다르다.
 * LIMIT은 WHERE로 다 검색하고 ORDER BY로 정렬한 뒤에 최종적으로 처리된다.
+* 다음은 한번 해본건데,
+* 전체 행의 수가 10009에서 LIMIT 5000을 타는 경우 COUNT(*)가 10009가 나왔고, WHERE <= 5000을 타는 경우 COUNT(*)가 5009가 나왔다.  
+`https://github.com/Hwannnn/wiki/blob/master/mysql/limit/limit%20%EC%BF%BC%EB%A6%AC.PNG?raw=true`  
+`https://github.com/Hwannnn/wiki/blob/master/mysql/limit/%EC%9B%90%EB%B3%B8limit.PNG?raw=true`
+`https://github.com/Hwannnn/wiki/blob/master/mysql/limit/ㅣㅑㅡㅑㅅlimit.PNG?raw=true`
+`https://github.com/Hwannnn/wiki/blob/master/mysql/limit/wherelimit.PNG?raw=true`
 
 ### LIMIT 오프셋
 * 보통 오프셋을 주기 위해 LIMIT a, b 이렇게 사용했다.
