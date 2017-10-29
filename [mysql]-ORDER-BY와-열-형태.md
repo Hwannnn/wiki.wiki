@@ -9,6 +9,6 @@
 <br/>
 
 * 순서대로 char - varchar - int 타입의 열로 정렬해본 결과이다.  
-![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/dictorderchar.PNG?raw=true)  
-![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/dictordervarchar.PNG?raw=true)  
+![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/dictorderchar.PNG?raw=true)
+![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/dictordervarchar.PNG?raw=true)
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/orderby/dictorderint.PNG?raw=true)
