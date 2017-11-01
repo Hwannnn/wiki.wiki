@@ -2,12 +2,12 @@
 
 ### 서론
 * 신입 프로젝트를 진행할 때, HTTP DELETE Method로 어떤 컨텐츠 삭제하는 ajax로 쏘고 컨트롤러에 매핑하는 로직을 구현하려 했습니다.
-* 변수로는 컨텐츠의 id를 @PathVariable로 받고, 그 외의 필요한 변수를 @RequestParam으로 받으려고 했습니다.
+* 변수로는 컨텐츠의 id를 @PathVariable로 받고, 그 외의 필요한 변수들은 @RequestParam으로 받으려고 했습니다.
 * **그런데** @RequestParam이 작동되지 않았다... Fiddler로 확인해봤을 때, Request는 application/x-www-form-urlencoded으로 데이터가 body에 잘 담겨서 날라갔다.. POST에선 잘 되었는데..
 
 ### 본론 1
-* @RequestBody를 통해 받을 수 있었지만, 저는 곧 죽어도 @RequestParam으로 받고 싶어서 구글링을 해 본 결과.
-* tomcat에서 request의 body 내용을 HTTP POST Method 일 때만 파싱해오도록 설정되어 있기 때문이라고 한다.
+* @RequestBody를 통해 Map 형식으로 받을 수 있었는데 그러면 또 get해서 뽑고 하기 싫어서, 곧 죽어도 @RequestParam으로 받고자 구글링을 해 본 결과.
+* 이는 spring문제가 아닌 tomcat에서 request의 body 내용을 HTTP POST Method 일 때만 파싱해오도록 설정되어 있기 때문이라고 한다.
 * 이를 해결하기 위한 한가지 방법으로, HTTP DELETE Method 일 경우에도 request의 body 내용을 파싱하도록 하는 것이였다.
 * 그 방법은 tomcat의 server.xml에서 parseBodyMethods="POST, DELETE" 이런 식으로 작성해 주는 것이다.  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/parsebody%EC%84%A4%EC%A0%95.PNG?raw=true)
