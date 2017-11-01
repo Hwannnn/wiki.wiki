@@ -3,7 +3,7 @@
 ### 서론
 * 신입 프로젝트를 진행할 때, HTTP DELETE Method로 어떤 컨텐츠 삭제하는 ajax로 쏘고 컨트롤러에 매핑하는 로직을 구현하려 했습니다.
 * 변수로는 컨텐츠의 id를 @PathVariable로 받고, 그 외의 필요한 변수를 @RequestParam으로 받으려고 했습니다.
-* **그런데** @RequestParam이 작동되지 않았다... Fiddler로 확인해봤을 때, Request는 application/x-www-form-urlencoded로 제대로 날라갔다..
+* **그런데** @RequestParam이 작동되지 않았다... Fiddler로 확인해봤을 때, Request는 application/x-www-form-urlencoded으로 데이터가 body에 잘 담겨서 날라갔다..
 
 ### 본론 1
 * @RequestBody를 통해 받을 수 있었지만, 저는 곧 죽어도 @RequestParam으로 받고 싶어서 구글링을 해 본 결과.
