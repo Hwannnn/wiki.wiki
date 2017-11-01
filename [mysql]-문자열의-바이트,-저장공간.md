@@ -5,12 +5,17 @@
 <br/>
 
 * UTF-8은 아스키 문자는 1바이트 한글은 3바이트를 가지고, euc-kr은 아스키문자는 바이트, 한글은 2바이트의 저장공간을 가진다.
-* 테스트
+* 테스트.
 * `select char_ex, char_length(char_ex), octet_length(char_ex) from utf8_table;`
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/character/utf8char.PNG?raw=true)
 * `select char_ex, char_length(char_ex), octet_length(char_ex) from euckr_table;`
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/character/euckrchar.PNG?raw=true)
 <br/>
+
+### 테스트 하면서 알게된 점
+* 처음에 create table를 이용해 테이블을 만들면 utf8이 디폴트여서 euckr로 바꾸고 테스트를 진행했는데, 한글 1자에 3바이트로 저장되었다. 
+* utf8로 생성한 후에 euckr로 바꾸면 적용이안되는건가 해서, 인코딩을 변경한후 다른 컬럼을 추가해서 시도해보니 
+
 
 ### 추가
 * table을 정의할때 varchar(60)처럼 (n)으로 열 타입의 크기를 정하는데, mysql 4.1 이전에는 n이 바이트였다면, 4.1 이후부터는 문자 수다.
