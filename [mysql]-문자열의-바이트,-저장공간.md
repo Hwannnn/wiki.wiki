@@ -7,7 +7,9 @@
 * UTF-8은 아스키 문자는 1바이트 한글은 3바이트를 가지고, euc-kr은 아스키문자는 바이트, 한글은 2바이트의 저장공간을 가진다.
 * 테스트
 * `select char_ex, char_length(char_ex), octet_length(char_ex) from utf8_table;`
-* 
+![](https://github.com/Hwannnn/wiki/blob/master/mysql/character/utf8char.PNG?raw=true)
+* `select char_ex, char_length(char_ex), octet_length(char_ex) from euckr_table;`
+![](https://github.com/Hwannnn/wiki/blob/master/mysql/character/euckrchar.PNG?raw=true)
 <br/>
 
 ### 추가
