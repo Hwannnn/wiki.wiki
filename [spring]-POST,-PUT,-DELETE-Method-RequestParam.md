@@ -16,15 +16,15 @@
 * 어떻게 실행되는지 톰캣 라이브러리를 아주 슬쩍 확인해봤다.
 * Connector.java  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody.PNG?raw=true)  
-> parse할 Method의 디폴트 값이 POST인 것을 확인했다.  
+* parse할 Method의 디폴트 값이 POST인 것을 확인했다.  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody_getset.PNG?raw=true)  
-> 스트링 문자열을 받아서 ","로 split하여 List로 set하는 것을 확인했다.
+* 스트링 문자열을 받아서 ","로 split하여 List로 set하는 것을 확인했다.
 <br/>
 
 * Request.java  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Request_parseParameter.PNG?raw=true)  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Request_parseBody%ED%99%95%EC%9D%B8.PNG?raw=true)  
-> 해당 메소드는 요청이 들어온 request의 HTTP Method가 tomcat sever.xml에 지정해놓은 parseBodyMethods에 있는지 확인하는 부분을 찾았고, 이후에 파싱이 진행되는 것 같다.
+* 해당 메소드는 요청이 들어온 request의 HTTP Method가 tomcat sever.xml에 지정해놓은 parseBodyMethods에 있는지 확인하는 부분을 찾았고, 이후에 파싱이 진행되는 것 같다.
 <br/>
 
 ## 본론 2
