@@ -5,7 +5,7 @@
 
 ### CASE문은 종류?
 1. 첫 번째는 CASE WHEN [조건식] THEN [식] 처럼, 조건식을 지정하여 표현하는 검색 CASE문과
-2. 두 번째는 CASE [식1] WHEN [식2] THEN [식3] 처럼, 식1이 식2면 식3 아니면 다음 WHEN .. 으로 표현하는 단순 CASE문이 있다.
+2. 두 번째는 CASE [식1] WHEN [식2] THEN [식3] 처럼, 식1이 식2면 식3 아니면 다음 WHEN .. 으로 표현하는 단순 CASE문이 있다.  
 ![](https://github.com/Hwannnn/wiki/blob/master/mysql/case/sqlcasetype.PNG?raw=true)
 <br/>
 
