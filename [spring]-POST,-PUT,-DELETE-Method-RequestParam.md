@@ -9,7 +9,7 @@
 * @RequestBody를 통해 Map 형식으로 받을 수 있었는데 그러면 또 get해서 뽑고 하기 싫어서, 곧 죽어도 @RequestParam으로 받고자 구글링을 해 본 결과.
 * 이는 spring문제가 아닌 tomcat에서 request의 body 내용을 HTTP POST Method 일 때만 파싱해오도록 설정되어 있기 때문이라고 한다.
 * 이를 해결하기 위한 한가지 방법으로, HTTP DELETE Method 일 경우에도 request의 body 내용을 파싱하도록 하는 것이였다.
-* 그 방법은 tomcat의 server.xml에서 parseBodyMethods="POST, DELETE" 이런 식으로 작성해 주는 것이다.  
+* 그 설정은 tomcat의 server.xml에서 parseBodyMethods="POST, DELETE" 이런 식으로 작성해 주는 것이다.  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/parsebody%EC%84%A4%EC%A0%95.PNG?raw=true)
 <br/>
 
