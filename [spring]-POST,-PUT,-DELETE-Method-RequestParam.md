@@ -15,8 +15,10 @@
 
 * 어떻게 실행되는지 톰캣 라이브러리를 슬쩍 봤다.
 * Connector.java  
-![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody.PNG?raw=true)  
-* parse할 Method의 디폴트 값이 POST인 것을 확인했다.  
+![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody.PNG?raw=true)    
+* parse할 Method의 디폴트 값이 POST인 것을 확인했다.
+<br/>
+
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody_getset.PNG?raw=true)  
 * 스트링 문자열을 받아서 ","로 split하여 List로 set하는 것을 확인했다.
 <br/>
