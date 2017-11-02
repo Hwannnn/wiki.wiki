@@ -13,7 +13,7 @@
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/parsebody%EC%84%A4%EC%A0%95.PNG?raw=true)
 <br/>
 
-* 어떻게 실행되는지 톰캣 라이브러리를 아주 슬쩍 확인해봤다.
+* 어떻게 실행되는지 톰캣 라이브러리를 슬쩍 봤다.
 * Connector.java  
 ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/Connector_parseBody.PNG?raw=true)  
 * parse할 Method의 디폴트 값이 POST인 것을 확인했다.  
