@@ -52,9 +52,7 @@
 
 
 ## 본론 2
-* 어느 멘토님께서 보시고 이 방법말고도 다른 방법이 있다고 말씀해주셔서 조금 더 구글링을 해봤습니다.
-
-* 그 결과. 스프링에서 제공하는 필터가 있었습니다.
+* 또 다른 방법으로는 스프링에서 제공하는 필터가 있었습니다.
 
 * request가 들어오면 서블릿에 가기전에 springframework.web.filter.HttpPutFormContentFilter 를 통해 필터단에서 request.getMethod()가 PUT과 PATCH이고 미디어 타입이 application/x-www-form-urlencode인 경우에 body를 파싱을 하는 것을 볼 수 있었습니다.   _참고 [4]_
   ![](https://github.com/Hwannnn/wiki/blob/master/apache/httpd.conf/HttpPutFormContentFilter.PNG?raw=true)
@@ -70,10 +68,6 @@
 ## 결론
 
 * 결국 1번 방법으로 PUT과 DELETE를 추가해서 설정하여 문제를 해결했습니다.
-
-* 그런데 왜 tomcat은 POST만 디폴트로 하였을는지.. 또 왜 스프링은 HttpDeleteFormContentFilter은 만들지 않았는지 생각이 들지만, 그건 RESTful을 더 공부하면서 생각해봐야 할 것같습니다..(더 공부해서 공유해보자니 오래걸릴 거 같습니다.)
-<br/>
-  ​
 
 * 두 방법에 대해 알아보고나니 HTTP PUT, DELETE Method를 사용하면서 Body에 데이터를 담아야했나 생각이 들으실 거 같습니다. 저도 지금 그렇게 생각합니다. 근데 당시에는 POST는 되는데 왜 PUT, DELETE는 안되나 싶어서 알아보게 되었고, 전혀 생각치 못한 tomcat의 문제?였다걸 알게 되서 재밌었습니다.
 
