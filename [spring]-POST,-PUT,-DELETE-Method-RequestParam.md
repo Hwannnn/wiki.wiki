@@ -4,16 +4,15 @@
 * 신입 프로젝트를 진행할 때, HTTP DELETE Method로 어떤 컨텐츠 삭제하는 ajax로 쏘고 컨트롤러에 매핑하는 로직을 구현하려 했습니다.
 * 변수로 컨텐츠의 id는 @PathVariable로 받고, 그 외의 필요한 변수들은 @RequestParam으로 받으려고 했습니다.
 * **그런데** 컨텐츠 id를 제외한 부가적인 변수들은 URL에 포함하지 않고 바디에 넣어 요청하니 @RequestParam에 매핑되지 않았습니다.
-* (지금 생각해보니 body에 담지않고 query string으로 날렸으면 될껄...)
+* query string으로 날리면 매핑되었겠지만, 당시에는 POST는 되는데 왜 PUT, DELETE는 안되나 싶어서 왜 안되는지 궁금했습니다.
 <br/>
 
 <br/>
 
 ### 본론 1
-
 * @RequestBody를 통해 받을 수 있었지만 그러면 또 추가적인 작업을 하는 것이 싫고, @RequestParam으로 받고자 구글링을 해보니 다소 충격적인 내용을 보게 되었습니다.
 
-* 문제는 spring문제가 아닌 tomcat에 있었습니다. tomcat에서 request의 body 내용을 HTTP POST Method 일 때만 파싱해오도록 설정되어 있기 때문이라는 내용이었습니다.  _참고 [1]_
+* 문제는 spring이 아닌 tomcat에 있었습니다. tomcat에서 request의 body 내용을 HTTP POST Method 일 때만 파싱해오도록 설정되어 있기 때문이라는 내용이었습니다.  _참고 [1]_
 
 * 이를 해결하기 위한 한가지 방법으로, HTTP DELETE Method 일 경우에도 request의 body 내용을 파싱하도록 설정하는 것이였습니다.
 
@@ -62,16 +61,14 @@
 * 그러나 HttpDeleteFormContentFilter는 없었습니다. 물론, 위의 코드를보아 HttpPutFormContentFilter에 DELETE 검사만 추가하여 똑같은 로직을 태워서 커스텀으로 만든 필터를 만들기는 쉬워보였습니다.
 <br/>
 
-
-
+<br/>
 
 ## 결론
 
-* 결국 1번 방법으로 PUT과 DELETE를 추가해서 설정하여 문제를 해결했습니다.
+* 결국 1번 방법으로 PUT과 DELETE를 추가해서 설정하여 문제를 해결했었습니다.
+<br/>
 
-* 두 방법에 대해 알아보고나니 HTTP PUT, DELETE Method를 사용하면서 Body에 데이터를 담아야했나 생각이 들으실 거 같습니다. 저도 지금 그렇게 생각합니다. 근데 당시에는 POST는 되는데 왜 PUT, DELETE는 안되나 싶어서 알아보게 되었고, 전혀 생각치 못한 tomcat의 문제?였다걸 알게 되서 재밌었습니다.
-
-
+<br/>
 
 ## 참고 URL
 
