@@ -3,7 +3,7 @@
 ### 서론
 * 신입 프로젝트를 진행할 때, HTTP DELETE Method로 어떤 컨텐츠 삭제하는 ajax로 쏘고 컨트롤러에 매핑하는 로직을 구현하려 했다.
 * 변수로 컨텐츠의 id는 @PathVariable로 받고, 그 외의 필요한 변수들은 @RequestParam으로 받으려고 했다.
-* query string으로 날리면 매핑되었겠지만, 당시에는 POST는 되는데 왜 PUT, DELETE는 안되나 싶어서 왜 안되는지 궁금했습니다.
+* body에 담긴 데이터가 POST Method에서는 @RequestParam에는 매핑이 되는데 왜 PUT, DELETE는 안되나 싶어서 왜 안되는지 궁금했다.
 <br/>
 
 <br/>
